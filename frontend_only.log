@@ -1,0 +1,8 @@
+ ERROR  unexpected argument '--no-deps' found
+
+  tip: a similar argument exists: '--global-deps'
+  tip: to pass '--no-deps' as a value, use '-- --no-deps'
+
+Usage: turbo run <--cache-dir <CACHE_DIR>|--concurrency <CONCURRENCY>|--continue[=<CONTINUE>]|--single-package|--framework-inference [<BOOL>]|--global-deps <GLOBAL_DEPS>|--env-mode [<ENV_MODE>]|--filter <FILTER>|--affected|--output-logs <OUTPUT_LOGS>|--log-order <LOG_ORDER>|--only|--pkg-inference-root <PKG_INFERENCE_ROOT>|--log-prefix <LOG_PREFIX>|TASKS|PASS_THROUGH_ARGS> <--filter <FILTER>|--affected>
+
+For more information, try '--help'.

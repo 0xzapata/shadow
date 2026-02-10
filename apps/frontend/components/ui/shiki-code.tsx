@@ -17,9 +17,16 @@ export function ShikiCode({
 }) {
   const [highlightedCode, setHighlightedCode] = useState<string>("");
   const [isLoading, setIsLoading] = useState(true);
+  const [prevChildren, setPrevChildren] = useState(children);
+
+  if (children !== prevChildren) {
+    setPrevChildren(children);
+    setIsLoading(true);
+  }
 
   useEffect(() => {
-    async function highlightCode() {
+    // Debounce highlighting to avoid freezing the UI during streaming
+    const timer = setTimeout(async () => {
       try {
         const highlighter = await getHighlighter();
         const html = highlighter.codeToHtml(children, {
@@ -27,16 +34,16 @@ export function ShikiCode({
           theme: "vesper",
         });
         setHighlightedCode(html);
+        setIsLoading(false);
       } catch (error) {
         console.warn("Failed to highlight code:", error);
         // Fallback to plain text
         setHighlightedCode(`<pre><code>${children}</code></pre>`);
-      } finally {
         setIsLoading(false);
       }
-    }
+    }, 150);
 
-    highlightCode();
+    return () => clearTimeout(timer);
   }, [children, language]);
 
   if (inline) {
