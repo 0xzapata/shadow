@@ -1,0 +1,33 @@
+turbo 2.5.5
+
+• Packages in scope: frontend
+• Running dev in 1 packages
+• Remote caching disabled
+frontend:dev: cache bypass, force executing 591f6ec204ac0b00
+frontend:dev:
+frontend:dev: > frontend@0.1.0 dev
+frontend:dev: > next dev --turbopack --port 3000
+frontend:dev:
+frontend:dev:    ▲ Next.js 15.3.5 (Turbopack)
+frontend:dev:    - Local:        http://localhost:3000
+frontend:dev:    - Network:      http://192.168.0.2:3000
+frontend:dev:    - Environments: .env.local
+frontend:dev:
+frontend:dev:  ✓ Starting...
+frontend:dev:  ○ Compiling middleware ...
+frontend:dev:  ✓ Compiled middleware in 564ms
+frontend:dev:  ✓ Ready in 2.2s
+frontend:dev:  ○ Compiling /auth ...
+frontend:dev:  ✓ Compiled /auth in 18.5s
+frontend:dev:  GET /auth 200 in 20831ms
+frontend:dev:  ○ Compiling /api/auth/[...auth] ...
+frontend:dev:  ✓ Compiled /api/auth/[...auth] in 3.9s
+frontend:dev:  GET /api/auth/get-session 200 in 6334ms
+frontend:dev:  ✓ Compiled middleware in 13ms
+frontend:dev:  ✓ Compiled in 291ms
+frontend:dev:  ○ Compiling /verification ...
+frontend:dev:  ✓ Compiled /verification in 18.3s
+frontend:dev:  GET /verification 200 in 18610ms
+frontend:dev:  GET /api/auth/get-session 200 in 112ms
+frontend:dev:  ✓ Compiled middleware in 372ms
+frontend:dev:  ✓ Compiled in 1984ms

@@ -1,0 +1,108 @@
+npm warn Unknown cli config "--filter". This will stop working in the next major version of npm.
+
+> dev
+> turbo run dev --filter=!sidecar
+
+turbo 2.5.5
+
+• Packages in scope: @repo/command-security, @repo/db, @repo/eslint-config, @repo/types, @repo/typescript-config, frontend, server
+• Running dev in 7 packages
+• Remote caching disabled
+@repo/db:dev: cache bypass, force executing 774a969792ec1e46
+server:dev: cache bypass, force executing 4c0ba0a321336393
+@repo/types:dev: cache bypass, force executing 9418ccb9c117b2de
+@repo/command-security:dev: cache bypass, force executing 742bc207f48abe16
+frontend:dev: cache bypass, force executing 591f6ec204ac0b00
+server:dev:
+server:dev: > server@1.0.0 dev
+server:dev: > nodemon --watch 'src/**/*.ts' --exec 'tsx' src/server.ts
+server:dev:
+@repo/types:dev:
+@repo/types:dev: > @repo/types@0.0.0 dev
+@repo/types:dev: > tsc --watch
+@repo/types:dev:
+@repo/command-security:dev:
+@repo/command-security:dev: > @repo/command-security@0.0.0 dev
+@repo/command-security:dev: > tsc --watch
+@repo/command-security:dev:
+@repo/db:dev:
+@repo/db:dev: > @repo/db@1.0.0 predev
+@repo/db:dev: > npm run generate
+@repo/db:dev:
+frontend:dev:
+frontend:dev: > frontend@0.1.0 dev
+frontend:dev: > next dev --turbopack --port 3000
+frontend:dev:
+server:dev: [33m[nodemon] 3.1.10[39m
+server:dev: [33m[nodemon] to restart at any time, enter `rs`[39m
+server:dev: [33m[nodemon] watching path(s): src/**/*.ts[39m
+server:dev: [33m[nodemon] watching extensions: ts,json[39m
+server:dev: [32m[nodemon] starting `tsx src/server.ts`[39m
+@repo/db:dev:
+@repo/db:dev: > @repo/db@1.0.0 generate
+@repo/db:dev: > prisma generate
+@repo/db:dev:
+@repo/types:dev: c1:59:47 AM - Starting compilation in watch mode...
+@repo/types:dev:
+@repo/command-security:dev: [2J[3J[H1:59:47 AM - Starting compilation in watch mode...
+@repo/command-security:dev:
+frontend:dev:    ▲ Next.js 15.3.5 (Turbopack)
+frontend:dev:    - Local:        http://localhost:3000
+frontend:dev:    - Network:      http://192.168.0.2:3000
+frontend:dev:    - Environments: .env.local
+frontend:dev:
+frontend:dev:  ✓ Starting...
+server:dev: [dotenv@17.2.1] injecting env (0) from .env -- tip: 📡 auto-backup env with Radar: https://dotenvx.com/radar
+server:dev: [dotenv@17.2.1] injecting env (0) from .env -- tip: 📡 auto-backup env with Radar: https://dotenvx.com/radar
+server:dev: Invalid development environment variables: {
+server:dev:   _errors: [],
+server:dev:   GITHUB_CLIENT_ID: { _errors: [ 'Required' ] },
+server:dev:   GITHUB_CLIENT_SECRET: { _errors: [ 'Required' ] },
+server:dev:   GITHUB_APP_USER_ID: { _errors: [ 'Required' ] },
+server:dev:   GITHUB_APP_SLUG: { _errors: [ 'Required' ] }
+server:dev: }
+server:dev: [31m[nodemon] app crashed - waiting for file changes before starting...[39m
+@repo/db:dev: Prisma schema loaded from prisma/schema.prisma
+frontend:dev:  ○ Compiling middleware ...
+@repo/command-security:dev:
+@repo/command-security:dev: 1:59:51 AM - Found 0 errors. Watching for file changes.
+frontend:dev:  ✓ Compiled middleware in 2s
+frontend:dev:  ✓ Ready in 4.9s
+@repo/db:dev:
+@repo/db:dev: ✔ Generated Prisma Client (v6.13.0) to ./generated/client in 1.15s
+@repo/db:dev:
+@repo/db:dev: Start by importing your Prisma Client (See: https://pris.ly/d/importing-client)
+@repo/db:dev:
+@repo/db:dev: Tip: Want to turn off tips and other hints? https://pris.ly/tip-4-nohints
+@repo/db:dev:
+@repo/db:dev:
+@repo/db:dev: > @repo/db@1.0.0 dev
+@repo/db:dev: > tsup src/* --watch
+@repo/db:dev:
+@repo/db:dev: Error: Cannot find module @rollup/rollup-linux-x64-gnu. npm has a bug related to optional dependencies (https://github.com/npm/cli/issues/4828). Please try `npm i` again after removing both package-lock.json and node_modules directory.
+@repo/db:dev:     at requireWithFriendlyError (/app/node_modules/rollup/dist/native.js:64:9)
+@repo/db:dev:     at Object.<anonymous> (/app/node_modules/rollup/dist/native.js:73:76)
+@repo/db:dev:     at Module._compile (node:internal/modules/cjs/loader:1706:14)
+@repo/db:dev:     at Object..js (node:internal/modules/cjs/loader:1839:10)
+@repo/db:dev:     at Module.load (node:internal/modules/cjs/loader:1441:32)
+@repo/db:dev:     at Function._load (node:internal/modules/cjs/loader:1263:12)
+@repo/db:dev:     at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+@repo/db:dev:     at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+@repo/db:dev:     at Module.require (node:internal/modules/cjs/loader:1463:12)
+@repo/db:dev:     at require (node:internal/modules/helpers:147:16)
+@repo/db:dev: npm error Lifecycle script `dev` failed with error:
+@repo/db:dev: npm error code 1
+@repo/db:dev: npm error path /app/packages/db
+@repo/db:dev: npm error workspace @repo/db@1.0.0
+@repo/db:dev: npm error location /app/packages/db
+@repo/db:dev: npm error command failed
+@repo/db:dev: npm error command sh -c tsup src/* --watch
+@repo/db:dev: ERROR: command finished with error: command (/app/packages/db) /app/node_modules/.bin/npm run dev exited (1)
+@repo/db#dev: command (/app/packages/db) /app/node_modules/.bin/npm run dev exited (1)
+
+ Tasks:    0 successful, 5 total
+Cached:    0 cached, 5 total
+  Time:    8.433s
+Failed:    @repo/db#dev
+
+ ERROR  run failed: command  exited (1)
